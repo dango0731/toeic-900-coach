@@ -1,0 +1,28 @@
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Node (devDependencies: serve, jsdom) ---
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# --- Env / secrets ---
+.env
+.env.local
+*.local
+
+# --- Misc ---
+*.log
+.cache/
+dist/
+docs/screenshots/*
+!docs/screenshots/.gitkeep
+!docs/screenshots/README.md
