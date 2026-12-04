@@ -23,6 +23,3 @@ yarn-error.log*
 *.log
 .cache/
 dist/
-docs/screenshots/*
-!docs/screenshots/.gitkeep
-!docs/screenshots/README.md
